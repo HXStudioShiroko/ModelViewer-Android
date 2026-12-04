@@ -1,0 +1,10 @@
+﻿.gradle/
+build/
+app/build/
+javac_out*/
+*.log
+*.apk
+*.iml
+.idea/
+local.properties
+captures/
